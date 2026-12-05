@@ -13,14 +13,28 @@
    Link: https://cybertesis.unmsm.edu.pe/item/b1f03256-56da-407d-8ced-18cb8df6fa7e
 
 
-[2\.](https://www.zotero.org/google-docs/?broken=mRFfPD)	[Fuentes H, Mauricio D. Smart water consumption measurement system for houses using IoT and cloud computing. Environ Monit Assess. el 28 de agosto de 2020;192(9):602. doi:10.1007/s10661-020-08535-4](https://www.zotero.org/google-docs/?broken=xKDtVz)  
+2. Título: Smart water consumption measurement system for houses using IoT and cloud computing
+   
+   Fecha de publicación: 28 de Agosto, 2020
+   
+   Resumen: La investigación presenta un sistema inteligente de medición y monitoreo del consumo de agua mediante tecnologías IoT y computación en la nube. Este permite visualizar el consumo en tiempo real y detectar posibles fugas mediante un algoritmo que analiza patrones normales y anómalos de consumo. Los resultados muestran un 100 % en las métricas de evaluación del algoritmo y un margen de error del 4,63 % en la medición del consumo de agua.
+   
+   Campo de aplicación: Gestión hídrica residencial y detección inteligente de fugas de agua.
+   
+   ¿Qué aporta al proyecto?:Proporciona fundamentos técnicos para implementar sistemas de monitoreo inteligente del consumo de agua mediante sensores IoT y algoritmos de detección de anomalías. Además, sirve como referencia para el registro del consumo, la identificación de posibles fugas y la estimación del desperdicio de agua en Aqua Alert.
+   
+   Link: https://link.springer.com/article/10.1007/s10661-020-08535-4
+   
+3. Título: 
 
-2. Titulo:
    Fecha de publicación:
+
    Resumen:
+
    Campo de aplicación:
+
    ¿Qué aporta al proyecto?:
+
    Link:
    
-
 [3\.](https://www.zotero.org/google-docs/?broken=H0srfU)	[Salmoral G, Zegarra E, Vázquez-Rowe I, González F, del Castillo L, Saravia GR, et al. Water-related challenges in nexus governance for sustainable development: Insights from the city of Arequipa, Peru. Sci Total Environ. el 10 de diciembre de 2020;747:141114. doi:10.1016/j.scitotenv.2020.141114](https://www.zotero.org/google-docs/?broken=ZLerxL) 
