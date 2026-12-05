@@ -1,5 +1,6 @@
 # Artículos cientificos
 
+
 1. Título: Sistema de medición inteligente de consumo de agua en hogares usando IoT y Cloud Computing
 
    Fecha de publicación: 2021
@@ -25,16 +26,14 @@
    
    Link: https://link.springer.com/article/10.1007/s10661-020-08535-4
    
-3. Título: 
+3. Título: Water-related challenges in nexus governance for sustainable development: Insights from the city of Arequipa, Peru
 
-   Fecha de publicación:
+   Fecha de publicación: 10 de Diciembre, 2020
 
-   Resumen:
+   Resumen: El estudio analiza los desafíos de la gestión sostenible de los recursos naturales, especialmente del agua, en las zonas urbanas y rurales de Arequipa, Perú. Mediante entrevistas, talleres y encuestas, identifica los problemas de coordinación entre los diferentes actores, la falta de planificación y los conflictos de prioridades que dificultan una adecuada gestión hídrica. Asimismo, destaca que el cambio climático, el crecimiento poblacional y el aumento de la demanda de agua incrementan la vulnerabilidad del abastecimiento. Finalmente, plantea fortalecer la gobernanza, la colaboración multisectorial y la planificación integrada para garantizar una gestión sostenible del agua y contribuir al cumplimiento de los Objetivos de Desarrollo Sostenible.
 
-   Campo de aplicación:
+   Campo de aplicación: Gestión integrada del agua y planificación de recursos hídricos frente al cambio climático y el crecimiento urbano.
 
-   ¿Qué aporta al proyecto?:
+   ¿Qué aporta al proyecto?: Proporciona un contexto sobre los desafíos de la gestión sostenible del agua en el Perú, destacando la importancia de reducir el desperdicio y mejorar el aprovechamiento de los recursos hídricos. Sirve como sustento para Aqua Alert, al evidenciar la necesidad de implementar soluciones tecnológicas que permitan monitorear el consumo, detectar posibles fugas y contribuir al uso eficiente del agua en las viviendas.
 
-   Link:
-   
-[3\.](https://www.zotero.org/google-docs/?broken=H0srfU)	[Salmoral G, Zegarra E, Vázquez-Rowe I, González F, del Castillo L, Saravia GR, et al. Water-related challenges in nexus governance for sustainable development: Insights from the city of Arequipa, Peru. Sci Total Environ. el 10 de diciembre de 2020;747:141114. doi:10.1016/j.scitotenv.2020.141114](https://www.zotero.org/google-docs/?broken=ZLerxL) 
+   Link: https://www.sciencedirect.com/science/article/pii/S004896972034643X
