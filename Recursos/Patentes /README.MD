@@ -26,8 +26,8 @@ LIMA – PERÚ
 2026
 
 * **Título :** Sistema de medición y detección de fugas de agua   
-* **Número:**US10410501B2   
-* **Fecha de publicación:**10/09/2019  
+* **Número:** US10410501B2   
+* **Fecha de publicación:** 10/09/2019  
 * **Resumen :** La presente invención es un sistema de medición de agua y detección de fugas que incluye un sistema de interrupción del suministro de agua para instalaciones residenciales o industriales/comerciales. El sistema consta de una estación base controlable remotamente con un mecanismo de encendido/apagado que se comunica de forma inalámbrica o por cable (X10, Zwave, UPB) con un controlador. La estación base con mecanismo de encendido/apagado se interpone en la tubería de agua desde la red principal hasta la zona de vivienda o de trabajo de una instalación o edificio residencial o industrial/comercial, de manera que la activación de la estación base con válvula de encendido/apagado impide el flujo de agua desde la red principal hacia la zona de vivienda cuando la vivienda o la instalación o edificio industrial/comercial está desocupada o sin supervisión. De esta forma, se evitan daños a la vivienda o a la instalación o edificio industrial/comercial por fallas en las tuberías de agua que la atraviesan mientras el mecanismo de apagado está activado.  
     
 * **Campo de aplicación:** El sistema está diseñado para instalaciones residenciales e industriales/comerciales  
@@ -55,7 +55,7 @@ LIMA – PERÚ
 
 * **Título :** Sistemas y métodos de detección y prevención de fugas de agua   
 * **Número:** [US7306008B2](https://worldwide.espacenet.com/patent/search?q=pn%3DUS7306008B2)    
-* **Fecha de publicación:**11/12/2007   
+* **Fecha de publicación:** 11/12/2007   
 * **Resumen:** Sistemas y métodos de detección y prevención de fugas de agua en los que el agua solo se suministra a las tuberías del edificio cuando un grifo o electrodoméstico la requiere, y se suministra a través de una válvula de cierre normalmente cerrada. Durante el tiempo en que el suministro principal de agua está cortado, se monitorea continuamente la presión del agua en las tuberías para detectar fugas en el edificio. La detección de una fuga activa una alarma y mantiene cerrada la válvula de cierre.**(3)**  
 * **Campo aplicación  :** Para edificios residenciales y comerciales.  
 * **¿Qué aporta para el proyecto ?**   
