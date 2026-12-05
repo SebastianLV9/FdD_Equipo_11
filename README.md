@@ -61,7 +61,7 @@ src="https://raw.githubusercontent.com/SebastianLV9/FdD_Equipo_11/main/Recursos/
 
 | Foto | Nombre | Rol | Intereses | Carrera |
 |------|--------|-----|-----------|----------|
-| <img src="/Recursos/Imágenes/Sebastian.png" width="90"/> | **Sebastian Layme** | Líder del equipo | Innovación social, sostenibilidad | Ingeniería Informática |
+| <img src="/Recursos/Imágenes/Sebastian.jpg" width="90"/> | **Sebastian Layme** | Líder del equipo | Innovación social, sostenibilidad | Ingeniería Informática |
 |<img src="https://raw.githubusercontent.com/SebastianLV9/FdD_Equipo_11/main/Recursos/Im%C3%A1genes/DANIEL%20OLIVA.jpeg" width="90"/>| **Daniel Oliva** | Responsable de investigación | Gestión ambiental, desarrollo comunitario| Ingeniería Informática |
 |<img src="https://raw.githubusercontent.com/SebastianLV9/FdD_Equipo_11/main/Recursos/Im%C3%A1genes/Jimena.jpeg" width="90"/>| **Jimena Vega** | Diseñadora | Diseño de prototipos, creatividad aplicada | Ingeniería informática |
 |<img src="https://raw.githubusercontent.com/SebastianLV9/FdD_Equipo_11/main/Recursos/Im%C3%A1genes/SUSAN%20LIMASCCA.jpeg" width="90"/>| **Susan S Limascca** | Encargado/a de documentación | Comunicación científica, redacción técnica | Ingeniería Industrial |
