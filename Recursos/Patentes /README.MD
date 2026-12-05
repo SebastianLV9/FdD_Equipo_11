@@ -4,38 +4,42 @@
 
     Número: US10410501B2   
 
-Fecha de publicación: 10 de Setiembre, 2019  
+    Fecha de publicación: 10 de Setiembre, 2019  
 
-Resumen: La presente invención es un sistema de medición de agua y detección de fugas que incluye un sistema de interrupción del suministro de agua para instalaciones residenciales o industriales/comerciales. El sistema consta de una estación base controlable remotamente con un mecanismo de encendido/apagado que se comunica de forma inalámbrica o por cable (X10, Zwave, UPB) con un controlador. La estación base con mecanismo de encendido/apagado se interpone en la tubería de agua desde la red principal hasta la zona de vivienda o de trabajo de una instalación o edificio residencial o industrial/comercial, de manera que la activación de la estación base con válvula de encendido/apagado impide el flujo de agua desde la red principal hacia la zona de vivienda cuando la vivienda o la instalación o edificio industrial/comercial está desocupada o sin supervisión. De esta forma, se evitan daños a la vivienda o a la instalación o edificio industrial/comercial por fallas en las tuberías de agua que la atraviesan mientras el mecanismo de apagado está activado.  
+    Resumen: La presente invención es un sistema de medición de agua y detección de fugas que incluye un sistema de interrupción del suministro de agua para instalaciones residenciales o industriales/comerciales. El sistema consta de una estación base controlable remotamente con un mecanismo de encendido/apagado que se comunica de forma inalámbrica o por cable (X10, Zwave, UPB) con un controlador. La estación base con mecanismo de encendido/apagado se interpone en la tubería de agua desde la red principal hasta la zona de vivienda o de trabajo de una instalación o edificio residencial o industrial/comercial, de manera que la activación de la estación base con válvula de encendido/apagado impide el flujo de agua desde la red principal hacia la zona de vivienda cuando la vivienda o la instalación o edificio industrial/comercial está desocupada o sin supervisión. De esta forma, se evitan daños a la vivienda o a la instalación o edificio industrial/comercial por fallas en las tuberías de agua que la atraviesan mientras el mecanismo de apagado está activado.  
     
-Campo de aplicación: El sistema está diseñado para instalaciones residenciales e industriales/comerciales  
+    Campo de aplicación: El sistema está diseñado para instalaciones residenciales e industriales/comerciales  
     
-¿Qué aporta para el proyecto?: Esta patente es una referencia clave, ya que nos confirma la viabilidad de un sistema que utiliza sensores de flujo, microprocesadores y circuitos de comunicación. A su vez, presenta un sistema de cierre automático en caso de fugas y también presenta un monitoreo de datos, el cual registra caudales de inicio, intermedios y finales.     
-    
-    
+    ¿Qué aporta para el proyecto?: Esta patente es una referencia clave, ya que nos confirma la viabilidad de un sistema que utiliza sensores de flujo, microprocesadores y circuitos de comunicación. A su vez, presenta un sistema de cierre automático en caso de fugas y también presenta un monitoreo de datos, el cual registra caudales de inicio, intermedios y finales.     
     
     
-- **Título:** Sistema, métodos y aparato para un detector y monitor de fugas  
-- **Número :** US10186137B2  
-- **Fecha de publicación:** 2019-01-22  
     
-- **Resumen:** Aspectos de la presente invención incluyen un detector y monitor de fugas que comprende: al menos un sensor de fugas adaptado para detectar una fuga de una sustancia; al menos un microcontrolador adaptado para recibir una señal del sensor de fugas; y al menos un módulo de comunicación inalámbrica adaptado para recibir la señal del microcontrolador, mediante lo cual el módulo de comunicación inalámbrica transmite un mensaje electrónico a al menos un usuario, y el usuario comunica de forma inalámbrica sus instrucciones al microcontrolador para ejercer control sobre al menos una válvula eléctrica transmitiendo al menos una señal eléctrica a dicha válvula eléctrica. Aspectos de la presente invención incluyen un detector y monitor de fugas que comprende: al menos un sensor de fugas adaptado para detectar una fuga de una sustancia; al menos un microcontrolador adaptado para recibir una señal del sensor de fugas; y al menos un módulo de comunicación inalámbrica adaptado para recibir la señal del microcontrolador, mediante lo cual el módulo de comunicación inalámbrica transmite un mensaje electrónico a un servidor basado en la nube de Internet y dicho servidor transmite el mensaje electrónico al dispositivo de un usuario, y el usuario comunica de forma inalámbrica sus instrucciones al servidor basado en la nube de Internet, el cual transmite dichas instrucciones al microcontrolador para ejercer control sobre al menos una válvula eléctrica transmitiendo al menos una señal eléctrica a dicha válvula eléctrica. Aspectos de la presente invención incluyen un método para ejercer control remoto sobre una válvula eléctrica que comprende las etapas de: colocar un detector de fugas en una ubicación adecuada para detectar fugas; recibir una notificación de una fuga; y comunicar instrucciones para ejercer control sobre una válvula eléctrica, provocando así el cierre de dicha válvula eléctrica.  
+    
+2. Título: Sistema, métodos y aparato para un detector y monitor de fugas  
+   
+   Número: US10186137B2  
+
+   Fecha de publicación: 2019-01-22  
+    
+   Resumen: Aspectos de la presente invención incluyen un detector y monitor de fugas que comprende: al menos un sensor de fugas adaptado para detectar una fuga de una sustancia; al menos un microcontrolador adaptado para recibir una señal del sensor de fugas; y al menos un módulo de comunicación inalámbrica adaptado para recibir la señal del microcontrolador, mediante lo cual el módulo de comunicación inalámbrica transmite un mensaje electrónico a al menos un usuario, y el usuario comunica de forma inalámbrica sus instrucciones al microcontrolador para ejercer control sobre al menos una válvula eléctrica transmitiendo al menos una señal eléctrica a dicha válvula eléctrica. Aspectos de la presente invención incluyen un detector y monitor de fugas que comprende: al menos un sensor de fugas adaptado para detectar una fuga de una sustancia; al menos un microcontrolador adaptado para recibir una señal del sensor de fugas; y al menos un módulo de comunicación inalámbrica adaptado para recibir la señal del microcontrolador, mediante lo cual el módulo de comunicación inalámbrica transmite un mensaje electrónico a un servidor basado en la nube de Internet y dicho servidor transmite el mensaje electrónico al dispositivo de un usuario, y el usuario comunica de forma inalámbrica sus instrucciones al servidor basado en la nube de Internet, el cual transmite dichas instrucciones al microcontrolador para ejercer control sobre al menos una válvula eléctrica transmitiendo al menos una señal eléctrica a dicha válvula eléctrica. Aspectos de la presente invención incluyen un método para ejercer control remoto sobre una válvula eléctrica que comprende las etapas de: colocar un detector de fugas en una ubicación adecuada para detectar fugas; recibir una notificación de una fuga; y comunicar instrucciones para ejercer control sobre una válvula eléctrica, provocando así el cierre de dicha válvula eléctrica.  
   (Zokaei & Jalilian, 2019\)  
-- **Campo aplicación :** Instalaciones residenciales o industriales/comerciales  
-    
-    
-    
-    
-- **¿Qué aporta para el proyecto?**  
-   Esta patente es útil, debido a que nos va a ayudar a perfeccionar y modelar el diseño de nuestro proyecto, evitando cometer errores innecesarios a lo largo del desarrollo de este proyecto.
 
-* **Título :** Sistemas y métodos de detección y prevención de fugas de agua   
-* **Número:** [US7306008B2](https://worldwide.espacenet.com/patent/search?q=pn%3DUS7306008B2)    
-* **Fecha de publicación:** 11/12/2007   
-* **Resumen:** Sistemas y métodos de detección y prevención de fugas de agua en los que el agua solo se suministra a las tuberías del edificio cuando un grifo o electrodoméstico la requiere, y se suministra a través de una válvula de cierre normalmente cerrada. Durante el tiempo en que el suministro principal de agua está cortado, se monitorea continuamente la presión del agua en las tuberías para detectar fugas en el edificio. La detección de una fuga activa una alarma y mantiene cerrada la válvula de cierre.**(3)**  
-* **Campo aplicación  :** Para edificios residenciales y comerciales.  
-* **¿Qué aporta para el proyecto ?**   
-  El sistema utiliza un hardware el cual aplica el cierre de la válvula principal, también utiliza una red de bajo voltaje que conecta los interruptores de los grifos y electrodomésticos, a un relé de control.
+   Campo aplicación: Instalaciones residenciales o industriales/comerciales  
+    
+   ¿Qué aporta para el proyecto?: Esta patente es útil, debido a que nos va a ayudar a perfeccionar y modelar el diseño de nuestro proyecto, evitando cometer errores innecesarios a lo largo del desarrollo de este proyecto.
+
+
+3. Título: Sistemas y métodos de detección y prevención de fugas de agua   
+
+   Número: [US7306008B2](https://worldwide.espacenet.com/patent/search?q=pn%3DUS7306008B2)    
+
+   Fecha de publicación: 11 de diciembre, 2007   
+
+   Resumen: Sistemas y métodos de detección y prevención de fugas de agua en los que el agua solo se suministra a las tuberías del edificio cuando un grifo o electrodoméstico la requiere, y se suministra a través de una válvula de cierre normalmente cerrada. Durante el tiempo en que el suministro principal de agua está cortado, se monitorea continuamente la presión del agua en las tuberías para detectar fugas en el edificio. La detección de una fuga activa una alarma y mantiene cerrada la válvula de cierre.**(3)**  
+
+   Campo aplicación: Para edificios residenciales y comerciales.  
+
+   ¿Qué aporta para el proyecto?: El sistema utiliza un hardware el cual aplica el cierre de la válvula principal, también utiliza una red de bajo voltaje que conecta los interruptores de los grifos y electrodomésticos, a un relé de control.
 
 REFERENCIA 
 
