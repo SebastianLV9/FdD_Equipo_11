@@ -12,6 +12,7 @@
    ¿Qué aporta al proyecto: Proporciona antecedentes sobre el uso de tecnologías IoT para medir y monitorear el consumo de agua, así como algoritmos basados en reglas y patrones históricos para identificar consumos anómalos. Esto sirve como referencia para el desarrollo de Aqua Alert en la detección de posibles fugas, el registro del consumo y la estimación del desperdicio de agua.
    
    Link: https://cybertesis.unmsm.edu.pe/item/b1f03256-56da-407d-8ced-18cb8df6fa7e
+   
 
 
 2. Título: Smart water consumption measurement system for houses using IoT and cloud computing
@@ -25,8 +26,10 @@
    ¿Qué aporta al proyecto?:Proporciona fundamentos técnicos para implementar sistemas de monitoreo inteligente del consumo de agua mediante sensores IoT y algoritmos de detección de anomalías. Además, sirve como referencia para el registro del consumo, la identificación de posibles fugas y la estimación del desperdicio de agua en Aqua Alert.
    
    Link: https://link.springer.com/article/10.1007/s10661-020-08535-4
+
    
-3. Título: Water-related challenges in nexus governance for sustainable development: Insights from the city of Arequipa, Peru
+   
+4. Título: Water-related challenges in nexus governance for sustainable development: Insights from the city of Arequipa, Peru
 
    Fecha de publicación: 10 de Diciembre, 2020
 
