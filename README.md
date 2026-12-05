@@ -50,7 +50,8 @@ Durante la vigilancia, cada nuevo evento de flujo se compara con estas firmas de
 ---
 ## 📸 Fotografía del Equipo  
 <p align="center">
-<img width="1408" height="768" alt="imagen_alumnos_IA" src="https://github.com/SebastianLV9/FdD_Equipo_11/blob/main/Recursos/Im%C3%A1genes/Foto%20Grupal.jpeg" />
+<img width="1408" height="768" alt="imagen_alumnos_IA"
+src="https://raw.githubusercontent.com/SebastianLV9/FdD_Equipo_11/main/Recursos/Im%C3%A1genes/FOTO%20GRUPAL.jpeg" />
   <em>Figura 1. Fotografía del equipo 11</em>
 </p>
 
