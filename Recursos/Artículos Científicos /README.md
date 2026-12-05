@@ -19,7 +19,7 @@
 
 2. Título: Smart water consumption measurement system for houses using IoT and cloud computing
 
-   Autor:
+   Autor: Fuentes, H., Mauricio, D.
    
    Fecha de publicación: 28 de Agosto, 2020
    
