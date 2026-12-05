@@ -1,30 +1,3 @@
-**UNIVERSIDAD PERUANA CAYETANO HEREDIA**
-
-**FACULTAD DE CIENCIAS E INGENIERÍA** 
-
-**CARRERA DE INGENIERÍA INFORMÁTICA \-  INDUSTRIAL**
-
-**![][image1]**
-
-**TALLER 4 DEL CURSO:**
-
-**CURSO: FUNDAMENTOS DE DISEÑO**
-
-**INTEGRANTES:**
-
-1\. Limascca Hanampa, Susan Samanta
-
-2\. Vega Sanchez, Jimena Natalia
-
-3\. Oliva Moscoso Daniel Fabrizio
-
-4.Sarmiento Montalvo Marlon Steeven 
-
-5\. Layme Vargas Sebastian Eduardo 
-
-LIMA – PERÚ   
-2026
-
 * **Título :** Sistema de medición y detección de fugas de agua   
 * **Número:** US10410501B2   
 * **Fecha de publicación:** 10/09/2019  
@@ -33,8 +6,7 @@ LIMA – PERÚ
 * **Campo de aplicación:** El sistema está diseñado para instalaciones residenciales e industriales/comerciales  
     
 * **¿Qué aporta para el proyecto?**  
-  Esta patente es una referencia clave, ya que nos confirma la viabilidad de un sistema que utiliza sensores de flujo, microprocesadores y circuitos de comunicación. A su vez, presenta un sistema de cierre automático en caso de fugas y también presenta un monitoreo de datos, el cual registra caudales de inicio, intermedios y finales.  
-    
+  Esta patente es una referencia clave, ya que nos confirma la viabilidad de un sistema que utiliza sensores de flujo, microprocesadores y circuitos de comunicación. A su vez, presenta un sistema de cierre automático en caso de fugas y también presenta un monitoreo de datos, el cual registra caudales de inicio, intermedios y finales.     
     
     
     
