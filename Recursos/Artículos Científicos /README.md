@@ -3,7 +3,7 @@
 
 1. Título: Sistema de medición inteligente de consumo de agua en hogares usando IoT y Cloud Computing
 
-   Autor: 
+   Autor: Fuentes Villanueva, Henry Gustavo
 
    Fecha de publicación: 2021
    
@@ -17,7 +17,9 @@
    
 
 
-3. Título: Smart water consumption measurement system for houses using IoT and cloud computing
+2. Título: Smart water consumption measurement system for houses using IoT and cloud computing
+
+   Autor:
    
    Fecha de publicación: 28 de Agosto, 2020
    
@@ -31,7 +33,9 @@
 
    
    
-4. Título: Water-related challenges in nexus governance for sustainable development: Insights from the city of Arequipa, Peru
+3. Título: Water-related challenges in nexus governance for sustainable development: Insights from the city of Arequipa, Peru
+
+   Autores: Gloria Salmoral, Eduardo Zegarra, Ian Vázquez-Rowe, Fernando González, Laureano del Castillo, Giuliana Rondón Saravia, Anil Graves, Dolores Rey, Jerry W. Knox
 
    Fecha de publicación: 10 de Diciembre, 2020
 
