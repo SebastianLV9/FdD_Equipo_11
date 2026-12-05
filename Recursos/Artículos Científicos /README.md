@@ -3,6 +3,8 @@
 
 1. Título: Sistema de medición inteligente de consumo de agua en hogares usando IoT y Cloud Computing
 
+   Autor: 
+
    Fecha de publicación: 2021
    
    Resumen: En la actualidad, en varios lugares del mundo, el consumo de agua no es medido y visualizado en tiempo real, además, las fugas de agua no son detectadas a tiempo y con alta precisión, por lo que se genera un desperdicio innecesario de agua. Es por ello que, en esta tesis, se presenta la implementación de un sistema de medición inteligente del consumo de agua bajo una arquitectura, con alto desacoplamiento e integración de diversas tecnologías, que permite visualizar, en tiempo real, estos consumos, además, se propone un algoritmo de detección de fugas basado en reglas, contexto histórico y ubicación del usuario que logra cubrir 10 posibles escenarios de consumo de agua entre consumo normal y anómalos. El sistema permite recopilar los datos desde un medidor inteligente, el cual es preprocesado en un servidor local (Gateway) y enviado a la Cloud cada cierto tiempo para ser analizado por el algoritmo de detección de fugas y, simultáneamente, ser visualizado desde una interfaz web. Los resultados muestran 100 % de exactitud (Accuracy), exhaustividad (Recall), precisión (Precision) y valor F1 (F1 Score) en el algoritmo para detectar fugas, superior a otros trabajos, y un margen de error de 4.63 % en el registro de la cantidad de agua consumida.
@@ -15,7 +17,7 @@
    
 
 
-2. Título: Smart water consumption measurement system for houses using IoT and cloud computing
+3. Título: Smart water consumption measurement system for houses using IoT and cloud computing
    
    Fecha de publicación: 28 de Agosto, 2020
    
