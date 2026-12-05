@@ -62,9 +62,9 @@ src="https://raw.githubusercontent.com/SebastianLV9/FdD_Equipo_11/main/Recursos/
 | Foto | Nombre | Rol | Intereses | Carrera |
 |------|--------|-----|-----------|----------|
 | <img src="/Recursos/Imágenes/Layme.jpeg" width="90"/> | **Sebastian Layme** | Líder del equipo | Innovación social, sostenibilidad |
-| <img src="/Recursos/Imágenes/Daniel.jpeg" width="90"/> | **Daniel Oliva** | Responsable de investigación | Gestión ambiental, desarrollo comunitario|
-| <img src="/Recursos/Imágenes/Jimena.jpeg" width="90"/> | **Jimena Vega** | Diseñadora | Diseño de prototipos, creatividad aplicada | Ingeniería informática |
-| <img src="/Recursos/Imágenes/integrante2.jpg" width="90"/> | **Susan S Limascca** | Encargado/a de documentación | Comunicación científica, redacción técnica |
+|<img src="https://raw.githubusercontent.com/SebastianLV9/FdD_Equipo_11/main/Recursos/Im%C3%A1genes/DANIEL%20OLIVA.jpeg" width="90"/>| **Daniel Oliva** | Responsable de investigación | Gestión ambiental, desarrollo comunitario|
+|<img src="https://raw.githubusercontent.com/SebastianLV9/FdD_Equipo_11/main/Recursos/Im%C3%A1genes/JIMENA%20VEGA.jpeg" width="90"/>| **Jimena Vega** | Diseñadora | Diseño de prototipos, creatividad aplicada | Ingeniería informática |
+|<img src="https://raw.githubusercontent.com/SebastianLV9/FdD_Equipo_11/main/Recursos/Im%C3%A1genes/SUSAN%20LIMASCCA.jpeg" width="90"/>| **Susan S Limascca** | Encargado/a de documentación | Comunicación científica, redacción técnica |
 | <img src="/Recursos/Imágenes/Marlon.png" width="90"/> | **Sarmiento Montalvo Marlon Steeven** | Programador/a - Modelador/a | Programación, análisis de datos, simulación |
 
 ---
